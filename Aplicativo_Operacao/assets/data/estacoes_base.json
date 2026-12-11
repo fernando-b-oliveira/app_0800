@@ -1,0 +1,4264 @@
+{
+  "outras_estacoes_rds": [
+    {
+      "id": "CGR1-UO2",
+      "nome": "UNIDADE DE ODORIZAÇÃO 2",
+      "tagPadrao": "CGR1-UO2",
+      "descPadrao": "UNIDADE DE ODORIZAÇÃO 2",
+      "site": "CGR",
+      "categoria": "rds_periferica",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "EN_EL",
+          "nome": "Leitura de Energia (kWh)",
+          "unidade": "kWh",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "LEL"
+          ]
+        },
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "NIVEL",
+          "nome": "Nível de Odorante",
+          "unidade": "L",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "ODR"
+          ]
+        },
+        {
+          "codigo": "P_TAN",
+          "nome": "Pressão Tanque Odorante",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "P_NIT",
+          "nome": "Cilindro / Injeção de Nitrogênio",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "NITR",
+            "PNIT"
+          ]
+        },
+        {
+          "codigo": "P_BOM",
+          "nome": "Pressão na Bomba",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "M_INS",
+          "nome": "Medição Instantânea",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "POTY",
+          "nome": "Potenciômetro (fixo)",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-ADM",
+      "nome": "ESTAÇÃO ADM",
+      "tagPadrao": "CGR2-ADM",
+      "descPadrao": "ESTAÇÃO ADM",
+      "site": "CGR",
+      "categoria": "rds_periferica",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "XVTA",
+          "nome": "Válvula XV (TA)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVA",
+            "21XVA"
+          ]
+        },
+        {
+          "codigo": "XVTB",
+          "nome": "Válvula XV (TB)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVB",
+            "22XVB"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "ME_OP",
+          "nome": "Medidor operando (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-ADM02",
+      "nome": "ESTAÇÃO ADM 02",
+      "tagPadrao": "CGR2-ADM02",
+      "descPadrao": "ESTAÇÃO ADM2",
+      "site": "CGR",
+      "categoria": "rds_periferica",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "2-1LM",
+          "nome": "ADM21 - Leitura Index Medidor",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "2-2LM",
+          "nome": "ADM22 - Leitura Index Medidor",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "21COR",
+          "nome": "ADM21 - Volume Corrigido CV",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "21NCO",
+          "nome": "ADM21 - Volume Não-Corrigido CV",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "21PEN",
+          "nome": "ADM21 - Pressão de Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "21PME",
+          "nome": "ADM21 - Pressão de Medição CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "21PS",
+          "nome": "ADM21 - Pressão de Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "21TCV",
+          "nome": "ADM21 - Temperatura Medição CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "21TS",
+          "nome": "ADM21 - Temperatura de Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "21TV",
+          "nome": "ADM21 - Tensão Bateria CV",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "21XVA",
+          "nome": "ADM21 - Válvula XV A",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "22COR",
+          "nome": "ADM22 - Volume Corrigido CV",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "22NCO",
+          "nome": "ADM22 - Volume Não-Corrigido CV",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "22PEN",
+          "nome": "ADM22 - Pressão de Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "22PME",
+          "nome": "ADM22 - Pressão de Medição CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "22PS",
+          "nome": "ADM22 - Pressão de Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "22TCV",
+          "nome": "ADM22 - Temperatura Medição CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "22TS",
+          "nome": "ADM22 - Temperatura de Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "22TV",
+          "nome": "ADM22 - Tensão Bateria CV",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "22XVB",
+          "nome": "ADM22 - Válvula XV B",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-BR",
+      "nome": "POSTO BRITO & ROSSI",
+      "tagPadrao": "CGR2-BR",
+      "descPadrao": "POSTO BRITO & ROSSI (SOUZA E MIRANDA)",
+      "site": "CGR",
+      "categoria": "rds_periferica",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "ME_OP",
+          "nome": "Medidor operando (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "IOG",
+          "nome": "Intensidade Odor Gás (1=Forte / 0=Fraco)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "SOP",
+          "nome": "Válvula SOP / SIOP (1=Ab / 0=Fec)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-MI",
+      "nome": "POSTO MIL (MINERVA FOODS)",
+      "tagPadrao": "CGR2-MI",
+      "descPadrao": "POSTO MIL",
+      "site": "CGR",
+      "categoria": "rds_periferica",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "ME_OP",
+          "nome": "Medidor operando (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-SM",
+      "nome": "SEMALO",
+      "tagPadrao": "CGR2-SM",
+      "descPadrao": "SEMALO",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "XVTA",
+          "nome": "Válvula XV (TA)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVA",
+            "21XVA"
+          ]
+        },
+        {
+          "codigo": "XVTB",
+          "nome": "Válvula XV (TB)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVB",
+            "22XVB"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "ME_OP",
+          "nome": "Medidor operando (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR3-ECPS",
+      "nome": "OILY LUBRIFICANTES (CARANDÁ)",
+      "tagPadrao": "CGR3-ECPS",
+      "descPadrao": "OILY LUBRIFICANTES E QUIMICOS (Antg. CARANDÁ PETROQUÍMICA)",
+      "site": "CGR",
+      "categoria": "rds_periferica",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "XVTA",
+          "nome": "Válvula XV (TA)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVA",
+            "21XVA"
+          ]
+        },
+        {
+          "codigo": "XVTB",
+          "nome": "Válvula XV (TB)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVB",
+            "22XVB"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR3-JBS",
+      "nome": "JBS S/A - UNIDADE 2",
+      "tagPadrao": "CGR3-JBS",
+      "descPadrao": "JBS S/A - UNIDADE 2",
+      "site": "CGR",
+      "categoria": "rds_periferica",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "XVTA",
+          "nome": "Válvula XV (TA)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVA",
+            "21XVA"
+          ]
+        },
+        {
+          "codigo": "XVTB",
+          "nome": "Válvula XV (TB)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVB",
+            "22XVB"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR3-YN",
+      "nome": "POSTO YONAMINE",
+      "tagPadrao": "CGR3-YN",
+      "descPadrao": "POSTO YONAMINE – PAULISTA",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGRE-EAL-001",
+      "nome": "POSTO ALIANÇA",
+      "tagPadrao": "CGRE-EAL-001",
+      "descPadrao": "POSTO ALIANÇA",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGRE-EPT-001",
+      "nome": "POSTO TRONCOSO (ALBATROZ)",
+      "tagPadrao": "CGRE-EPT-001",
+      "descPadrao": "POSTO TRONCOSO (Albatroz) / AUTO POSTO TUIUIU",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGRE-ESH-001",
+      "nome": "SHOPPING CGR PRAÇA",
+      "tagPadrao": "CGRE-ESH-001",
+      "descPadrao": "SHOPPING CGR PRAÇA / SANTA CASA",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "XVTA",
+          "nome": "Válvula XV (TA)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVA",
+            "21XVA"
+          ]
+        },
+        {
+          "codigo": "XVTB",
+          "nome": "Válvula XV (TB)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVB",
+            "22XVB"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGRE-ESH-002",
+      "nome": "SHOPPING - COOGERAÇÃO",
+      "tagPadrao": "CGRE-ESH-002",
+      "descPadrao": "SHOPPING - COOGERAÇÃO",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "XVTA",
+          "nome": "Válvula XV (TA)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVA",
+            "21XVA"
+          ]
+        },
+        {
+          "codigo": "XVTB",
+          "nome": "Válvula XV (TB)",
+          "unidade": "*",
+          "tipo": "valvula",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "XVB",
+            "22XVB"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGRE-KPW-001",
+      "nome": "KEPLER WEBER",
+      "tagPadrao": "CGRE-KPW-001",
+      "descPadrao": "KEPLER WEBER",
+      "site": "CGR",
+      "categoria": "rds_periferica",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-CC",
+      "nome": "COCA-COLA",
+      "tagPadrao": "CGR2-CC",
+      "descPadrao": "COCA-COLA",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR3-TX",
+      "nome": "POSTO ROTA 67 (COOPERTÁXI)",
+      "tagPadrao": "CGR3-TX",
+      "descPadrao": "POSTO COOPERTÁXI / ROTA 67",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGRE-ESC-001",
+      "nome": "POSTO SAN CARLO (SHOPPING CGR)",
+      "tagPadrao": "CGRE-ESC-001",
+      "descPadrao": "POSTO SAN CARLO / SHOPPING CAMPO GRANDE",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR3-PS",
+      "nome": "POSTO SÃO CRISTÓVÃO",
+      "tagPadrao": "CGR3-PS",
+      "descPadrao": "POSTO SÃO CRISTÓVÃO",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-WA",
+      "nome": "WHITE MARTINS",
+      "tagPadrao": "CGR1-WA",
+      "descPadrao": "WHITE MARTINS",
+      "site": "CGR",
+      "categoria": "rds_periferica",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-HR",
+      "nome": "HOSPITAL REGIONAL",
+      "tagPadrao": "CGR2-HR",
+      "descPadrao": "HOSPITAL REGIONAL (PERIFÉRICA)",
+      "site": "CGR",
+      "categoria": "rds_periferica",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "T_SAI",
+          "nome": "Temperatura na Saída",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "TSAI",
+            "21TS",
+            "22TS"
+          ]
+        },
+        {
+          "codigo": "M_MED",
+          "nome": "Índice Medidor (INDEX)",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "INDEX",
+            "LER"
+          ]
+        },
+        {
+          "codigo": "PMED",
+          "nome": "Pressão de Medição - CV",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21PME",
+            "22PME"
+          ]
+        },
+        {
+          "codigo": "T_MED",
+          "nome": "Temperatura de Medição - CV",
+          "unidade": "°C",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TCV",
+            "22TCV"
+          ]
+        },
+        {
+          "codigo": "V_COR",
+          "nome": "Leitura Volume Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21COR",
+            "22COR"
+          ]
+        },
+        {
+          "codigo": "V_NCO",
+          "nome": "Leitura Volume Não-Corrigido",
+          "unidade": "m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21NCO",
+            "22NCO"
+          ]
+        },
+        {
+          "codigo": "%NO",
+          "nome": "Porcentagem do Nível de Óleo",
+          "unidade": "%",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TB",
+          "nome": "Tensão da Bateria",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "21TV",
+            "22TV"
+          ]
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    },
+    {
+      "id": "CGRE-OMR-001",
+      "nome": "ESTAÇÃO OMR",
+      "tagPadrao": "CGRE-OMR-001",
+      "descPadrao": "ESTAÇÃO OMR (AGEPAN / ODORIZAÇÃO)",
+      "site": "CGR",
+      "categoria": "rds_central",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "P_ENT",
+          "nome": "Pressão na Entrada",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "PENT",
+            "21PEN",
+            "22PEN"
+          ]
+        },
+        {
+          "codigo": "PSAI",
+          "nome": "Pressão na Saída",
+          "unidade": "Kgf/cm²",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES",
+          "aliases": [
+            "P_SAI",
+            "21PS",
+            "22PS"
+          ]
+        },
+        {
+          "codigo": "ODOR",
+          "nome": "Cheiro / Odor (2=Forte, 1=Mod, 0=Fraco)",
+          "unidade": "*",
+          "tipo": "odor",
+          "testPointPadrao": "I.ODOR",
+          "aliases": [
+            "ODR"
+          ]
+        },
+        {
+          "codigo": "C_TBM",
+          "nome": "TBM COG 3min",
+          "unidade": "mg/m3",
+          "tipo": "numero",
+          "testPointPadrao": "I.ODOR"
+        },
+        {
+          "codigo": "C_THT",
+          "nome": "THT COG 3min",
+          "unidade": "mg/m3",
+          "tipo": "numero",
+          "testPointPadrao": "RDS_PRES"
+        },
+        {
+          "codigo": "TELEM",
+          "nome": "Telemetria (1=Sim / 0=Não)",
+          "unidade": "*",
+          "tipo": "binario",
+          "testPointPadrao": "RDS_PRES"
+        }
+      ]
+    }
+  ],
+  "pontos_spc_base": [
+    {
+      "id": "CGR1-PT-01",
+      "nome": "DPJI_UO (PROT)",
+      "tagPadrao": "CGR1-PT-01",
+      "descPadrao": "SPC · DPJI_UO (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-02",
+      "nome": "CMI- (1) - MSGÁS",
+      "tagPadrao": "CGR1-PT-02",
+      "descPadrao": "SPC · CMI- (1) - MSGÁS",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "MPMSG"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "MPMSG"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "MPMSG"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "MPMSG"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-03",
+      "nome": "Km 001 + 930m",
+      "tagPadrao": "CGR1-PT-03",
+      "descPadrao": "SPC · Km 001 + 930m",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-04",
+      "nome": "Km 002 + 670m",
+      "tagPadrao": "CGR1-PT-04",
+      "descPadrao": "SPC · Km 002 + 670m",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-05",
+      "nome": "Vicinal BR",
+      "tagPadrao": "CGR1-PT-05",
+      "descPadrao": "SPC · Vicinal BR",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-06",
+      "nome": "Km 004 + 40m",
+      "tagPadrao": "CGR1-PT-06",
+      "descPadrao": "SPC · Km 004 + 40m",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-07",
+      "nome": "Próximo WA",
+      "tagPadrao": "CGR1-PT-07",
+      "descPadrao": "SPC · Próximo WA",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-08",
+      "nome": "DPJI WA (PROT)",
+      "tagPadrao": "CGR1-PT-08",
+      "descPadrao": "SPC · DPJI WA (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-09",
+      "nome": "5m da vicinal",
+      "tagPadrao": "CGR1-PT-09",
+      "descPadrao": "SPC · 5m da vicinal",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-10",
+      "nome": "3Km da vicinal",
+      "tagPadrao": "CGR1-PT-10",
+      "descPadrao": "SPC · 3Km da vicinal",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-11",
+      "nome": "6Km da vicinal",
+      "tagPadrao": "CGR1-PT-11",
+      "descPadrao": "SPC · 6Km da vicinal",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-12",
+      "nome": "DPJI ERP (PROT)",
+      "tagPadrao": "CGR1-PT-12",
+      "descPadrao": "SPC · DPJI ERP (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR1-PT-13",
+      "nome": "DPJI ERP (PROT)",
+      "tagPadrao": "CGR1-PT-13",
+      "descPadrao": "SPC · DPJI ERP (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-14",
+      "nome": "Hospital Pênfigo",
+      "tagPadrao": "CGR2-PT-14",
+      "descPadrao": "SPC · Hospital Pênfigo",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-15",
+      "nome": "Frente ao BR",
+      "tagPadrao": "CGR2-PT-15",
+      "descPadrao": "SPC · Frente ao BR",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-16",
+      "nome": "DPJI BR (PROT)",
+      "tagPadrao": "CGR2-PT-16",
+      "descPadrao": "SPC · DPJI BR (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-17",
+      "nome": "Próx Terminal",
+      "tagPadrao": "CGR2-PT-17",
+      "descPadrao": "SPC · Próx Terminal",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-18",
+      "nome": "DPJI HR (PROT)",
+      "tagPadrao": "CGR2-PT-18",
+      "descPadrao": "SPC · DPJI HR (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-19",
+      "nome": "Próx Vega Sopave-Financial",
+      "tagPadrao": "CGR2-PT-19",
+      "descPadrao": "SPC · Próx Vega Sopave-Financial",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-20",
+      "nome": "Próx S. Bento-Romero",
+      "tagPadrao": "CGR2-PT-20",
+      "descPadrao": "SPC · Próx S. Bento-Romero",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-21",
+      "nome": "Próx RET 02",
+      "tagPadrao": "CGR2-PT-21",
+      "descPadrao": "SPC · Próx RET 02",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-22",
+      "nome": "Próx Cristo Rei Aguas",
+      "tagPadrao": "CGR2-PT-22",
+      "descPadrao": "SPC · Próx Cristo Rei Aguas",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-23",
+      "nome": "DPJI ERS (PROT)",
+      "tagPadrao": "CGR2-PT-23",
+      "descPadrao": "SPC · DPJI ERS (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-24",
+      "nome": "DPJI ERS SEMALO (PROT)",
+      "tagPadrao": "CGR2-PT-24",
+      "descPadrao": "SPC · DPJI ERS SEMALO (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-25",
+      "nome": "Viaduto",
+      "tagPadrao": "CGR2-PT-25",
+      "descPadrao": "SPC · Viaduto",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-26",
+      "nome": "DPJI MIL (PROT)",
+      "tagPadrao": "CGR2-PT-26",
+      "descPadrao": "SPC · DPJI MIL (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-27",
+      "nome": "Faculdade Estácio de Sá",
+      "tagPadrao": "CGR2-PT-27",
+      "descPadrao": "SPC · Faculdade Estácio de Sá",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-28",
+      "nome": "Vitor Meirelles x Ucy Nacamine",
+      "tagPadrao": "CGR2-PT-28",
+      "descPadrao": "SPC · Vitor Meirelles x Ucy Nacamine",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-29",
+      "nome": "Vitor Meirelles x Profª Hilário Rocha",
+      "tagPadrao": "CGR2-PT-29",
+      "descPadrao": "SPC · Vitor Meirelles x Profª Hilário Rocha",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-30",
+      "nome": "DPJI SEMALO (PROT)",
+      "tagPadrao": "CGR2-PT-30",
+      "descPadrao": "SPC · DPJI SEMALO (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-31",
+      "nome": "DPJI CGR1-ERP (PROT)",
+      "tagPadrao": "CGR2-PT-31",
+      "descPadrao": "SPC · DPJI CGR1-ERP (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-32",
+      "nome": "Km 1,7",
+      "tagPadrao": "CGR2-PT-32",
+      "descPadrao": "SPC · Km 1,7",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-33",
+      "nome": "Km 2,1",
+      "tagPadrao": "CGR2-PT-33",
+      "descPadrao": "SPC · Km 2,1",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-34",
+      "nome": "Km 2,3",
+      "tagPadrao": "CGR2-PT-34",
+      "descPadrao": "SPC · Km 2,3",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-35",
+      "nome": "Km 3,6",
+      "tagPadrao": "CGR2-PT-35",
+      "descPadrao": "SPC · Km 3,6",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-36",
+      "nome": "Km 4,2",
+      "tagPadrao": "CGR2-PT-36",
+      "descPadrao": "SPC · Km 4,2",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-37",
+      "nome": "Km 7,4",
+      "tagPadrao": "CGR2-PT-37",
+      "descPadrao": "SPC · Km 7,4",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-38",
+      "nome": "Km 9,0",
+      "tagPadrao": "CGR2-PT-38",
+      "descPadrao": "SPC · Km 9,0",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-39",
+      "nome": "Km 9,3",
+      "tagPadrao": "CGR2-PT-39",
+      "descPadrao": "SPC · Km 9,3",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-40",
+      "nome": "DPJI INDUBRASIL (PROT)",
+      "tagPadrao": "CGR2-PT-40",
+      "descPadrao": "SPC · DPJI INDUBRASIL (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-41",
+      "nome": "Coca Cola - CGR2-VE-16",
+      "tagPadrao": "CGR2-PT-41",
+      "descPadrao": "SPC · Coca Cola - CGR2-VE-16",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-42",
+      "nome": "DPJI Coca Cola (PROT)",
+      "tagPadrao": "CGR2-PT-42",
+      "descPadrao": "SPC · DPJI Coca Cola (PROT)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-43",
+      "nome": "Sem Limite x Costa e Silva",
+      "tagPadrao": "CGR2-PT-43",
+      "descPadrao": "SPC · Sem Limite x Costa e Silva",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-44",
+      "nome": "VITOR MEIRELLES, ao lado da VE-31",
+      "tagPadrao": "CGR2-PT-44",
+      "descPadrao": "SPC · VITOR MEIRELLES, ao lado da VE-31",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    },
+    {
+      "id": "CGR2-PT-45",
+      "nome": "DPJIERS-2 Rita Vieira (Prot.)",
+      "tagPadrao": "CGR2-PT-45",
+      "descPadrao": "SPC · DPJIERS-2 Rita Vieira (Prot.)",
+      "site": "CGR",
+      "categoria": "spc",
+      "sincronizadaIfs": false,
+      "parametros": [
+        {
+          "codigo": "PTMAX",
+          "nome": "Potencial Máximo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTMIN",
+          "nome": "Potencial Mínimo",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTPRE",
+          "nome": "Potencial Regulado",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        },
+        {
+          "codigo": "PTCA",
+          "nome": "Potencial Corrente Alternada",
+          "unidade": "V",
+          "tipo": "numero",
+          "testPointPadrao": "PONTO DE TESTE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Regras R8/ProGuard — MSGÁS Serviço de Campo (SEC-04)
+-keep class io.flutter.app.** { *; }
+-keep class io.flutter.plugin.** { *; }
+-keep class io.flutter.util.** { *; }
+-keep class io.flutter.view.** { *; }
+-keep class io.flutter.** { *; }
+-keep class io.flutter.plugins.** { *; }
+-keep class br.com.msgas.app_ifs_flutter.** { *; }
+-keep class com.pichillilorenzo.flutter_inappwebview_android.** { *; }
+-keep class com.pichillilorenzo.flutter_inappwebview.** { *; }
+-dontwarn com.pichillilorenzo.flutter_inappwebview_android.**
+-dontwarn io.flutter.**
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod

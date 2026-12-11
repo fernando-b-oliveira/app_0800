@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Permissões IFS10 — Lacres no App de Campo</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;background:#f4f6f8;margin:0;padding:24px;color:#1d2733}
+.card{background:#fff;border-radius:12px;max-width:860px;margin:auto;padding:24px 28px;box-shadow:0 2px 10px #0001}
+h1{font-size:20px;margin:0 0 4px}.sub{color:#5b6875;font-size:13px;margin-bottom:18px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:18px}
+th{background:#0b5394;color:#fff;text-align:left;padding:8px}td{padding:8px;border-bottom:1px solid #e3e7eb;vertical-align:top}
+.p{background:#fdecea}.ok{background:#e8f5e9}.q{background:#fff8e1}
+code{background:#eef1f4;padding:1px 4px;border-radius:4px;font-size:12px}
+.tag{font-weight:600;white-space:nowrap}
+</style></head><body><div class="card">
+<h1>🔒 Lacres no App de Campo — liberações para o perfil técnico (IFS10)</h1>
+<div class="sub">Testado ao vivo com o usuário técnico FERNANDO em 04/12/2026 (OS de teste 38473). Conceder no permission set dos técnicos (ex.: <code>MSG_TEC_AURENA</code>).</div>
+
+<table>
+<tr><th>#</th><th>O que o técnico faz</th><th>Projeção / ação IFS10</th><th>Situação</th></tr>
+<tr class="p"><td>1</td><td>Dar baixa do lacre na OS (emitir material da requisição — "Baixar Manualmente")</td><td><code>ManualIssueAssistantHandling</code><br>entidade <code>ManualIssueVirtualSet</code> (POST) + ações do assistente de emissão manual</td><td class="tag">❌ 403 — PEDIR</td></tr>
+<tr class="p"><td>2</td><td>Emitir lacre 1/2" e 3/4" do local de estoque <b>RAFAEL</b> (âncora sai do local do próprio técnico)</td><td>Acesso de emissão ao local de estoque <code>RAFAEL</code> no site <code>CGR</code></td><td class="tag">❌ depende do item 1 — PEDIR</td></tr>
+<tr class="q"><td>3</td><td>Instalar o lacre novo no equipamento (serial "Em operação" na válvula)</td><td><code>ReportInWorkOrderHandling</code> → ação <code>SetOk</code></td><td class="tag">⚠️ não testado (depende da baixa) — PEDIR junto</td></tr>
+<tr class="q"><td>4</td><td>Tirar o lacre antigo de operação</td><td><code>ReportInWorkOrderHandling</code> → ação <code>SetOutofOperationSerial</code></td><td class="tag">⚠️ não testado — PEDIR junto</td></tr>
+<tr class="p"><td>4b</td><td>Tirar o lacre da posse de outro técnico e passar para si (1 unidade, ex.: GILMAR → FERNANDO)</td><td><code>MoveInventoryPart</code> → <code>InventoryPartInStockSet/NewPartLocArray</code> (Mover Peça de Inventário)</td><td class="tag">❌ PEDIR</td></tr>
+<tr class="q"><td>4c</td><td>Ver com quem está o lacre (posse pelo nº)</td><td><code>PartSerialHandling</code> → <code>PartSerialCatalogSet</code> (leitura)</td><td class="tag">⚠️ PEDIR leitura</td></tr>
+<tr class="ok"><td>5</td><td>Criar e liberar requisição de material + linha do lacre</td><td><code>MaintenanceMaterialRequisitionHandling</code></td><td class="tag">✅ já liberado</td></tr>
+<tr class="ok"><td>6</td><td>Registrar a troca nas Notas Livres da OS</td><td><code>WorkOrderNotesHandling</code> → <code>WorkOrderNotesArray</code></td><td class="tag">✅ já liberado</td></tr>
+<tr class="ok"><td>7</td><td>Registrar na nota da tarefa + fotos</td><td><code>TechPortalTaskExecution.ModifyInspectionNote</code>, anexos de mídia</td><td class="tag">✅ já liberado</td></tr>
+<tr class="ok"><td>8</td><td>Bater ponto / concluir tarefa baixada no celular</td><td><code>MaintEngApp</code> → <code>CustomTravel / CustomStartWork / CustomCompleteWork</code></td><td class="tag">✅ já liberado</td></tr>
+</table>
+
+<div class="sub"><b>Sem as liberações 1–4</b> o app já funciona: registra nota + fotos e deixa a baixa/instalação como <b>"Aguardando escritório"</b> (o escritório conclui pela extensão). Com elas, o técnico fecha tudo sozinho em campo, inclusive no 4G.</div>
+</div></body></html>

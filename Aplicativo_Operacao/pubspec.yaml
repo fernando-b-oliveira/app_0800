@@ -1,0 +1,30 @@
+name: app_ifs_flutter
+description: "MSGAS Servico de Campo — Operacao Movel, Medidas RDS/SPC e Radar de Placas"
+publish_to: "none"
+version: 3.10.8+49
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_inappwebview: ^6.0.0
+  dio: ^5.4.0
+  dio_cookie_manager: ^3.1.1
+  cookie_jar: ^4.0.8
+  geolocator: ^10.1.0
+  image_picker: ^1.0.7
+  shared_preferences: ^2.2.2
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icones/
+    - assets/data/estacoes_base.json
